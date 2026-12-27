@@ -64,13 +64,42 @@
 
 ## Скриншоты
 
-- Скриншот 1: `01-ansible-env-setup.png` — окружение Ansible (ansible --version)
-- Скриншот 2: `02-my-own-module.png` — my_own_module.py
-- Скриншот 3: `03-module-local-run.png` — локальный запуск модуля
-- Скриншот 4: `04-playbook-idempotence.png` — идемпотентность playbook
-- Скриншот 5: `05-collection-init.png` — ansible-galaxy collection init
-- Скриншот 6: `06-collection-structure.png` — структура collection
-- Скриншот 7: `07-collection-tag.png` — git tag 1.0.0
-- Скриншот 8: `08-collection-build.png` — ansible-galaxy collection build
-- Скриншот 9: `09-collection-install.png` — установка из архива
-- Скриншот 10: `10-playbook-run.png` — запуск playbook из collection
+### 1. Окружение Ansible
+
+![01-ansible-env-setup](img/01-ansible-env-setup.png)
+
+### 2. Модуль `my_own_module.py`
+
+![02-my-own-module](img/02-my-own-module.png)
+
+### 3. Локальный запуск модуля
+
+![03-module-local-run](img/03-module-local-run.png)
+
+### 4. Идемпотентность playbook
+
+![04-playbook-idempotence](img/04-playbook-idempotence.png)
+
+### 5. `ansible-galaxy collection init`
+
+![05-collection-init](img/05-collection-init.png)
+
+### 6. Структура collection
+
+![06-collection-structure](img/06-collection-structure.png)
+
+### 7. Git-тег 1.0.0
+
+![07-collection-tag](img/07-collection-tag.png)
+
+### 8. `ansible-galaxy collection build`
+
+![08-collection-build](img/08-collection-build.png)
+
+### 9. Установка collection из архива
+
+![09-collection-install](img/09-collection-install.png)
+
+### 10. Запуск playbook из collection
+
+![10-playbook-run](img/10-playbook-run.png)
