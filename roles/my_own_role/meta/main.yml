@@ -1,0 +1,11 @@
+---
+galaxy_info:
+  role_name: my_own_role
+  namespace: my_own_namespace
+  author: Kseniya Volchitsa
+  description: Role to create a text file using my_own_module
+  license: MIT
+  min_ansible_version: "2.15"
+  galaxy_tags: []
+
+dependencies: []
