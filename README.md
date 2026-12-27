@@ -9,6 +9,7 @@
 
 ## Структура
 
+```
 08-ansible-06-module/
 ├── my_own_module/
 │   ├── my_own_module.py       # модуль
@@ -28,6 +29,7 @@
 └── test-install/
     ├── my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz
     └── test_role.yml
+```
 
 ## Ход работы
 
